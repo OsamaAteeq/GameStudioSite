@@ -49,7 +49,3 @@ variable names. [One line each: MongoDB connection, SMTP, Turnstile.]
   VM over SSH through Cloudflare Access, then runs `docker compose pull`,
   `docker compose up -d` and prunes old images.
 - All credentials are GitHub Actions secrets.
-
-## Deployment
-Push to `main` -> GitHub Actions builds a Docker image -> pushes it to GitHub
-Container Registry -> [how the VM pulls and restarts it].
