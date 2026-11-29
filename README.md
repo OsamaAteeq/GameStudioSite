@@ -5,9 +5,8 @@ as a custom ASP.NET Core MVC application on .NET 10.
 
 Live: https://jzb4.com
 
-<img width="1860" height="863" alt="Screenshot 2026-11-29 174429" src="https://github.com/user-attachments/assets/6ef266d4-903b-4e2c-843a-a96b6eb71b7b" />
 <img width="1852" height="867" alt="Screenshot 2026-11-29 174403" src="https://github.com/user-attachments/assets/40bd1500-17ff-4346-a309-8185c35cc9d9" />
-
+<img width="1860" height="863" alt="Screenshot 2026-11-29 174429" src="https://github.com/user-attachments/assets/6ef266d4-903b-4e2c-843a-a96b6eb71b7b" />
 
 ## Features
 - Responsive studio site: Home, Games, Services, About, Updates, Contact
